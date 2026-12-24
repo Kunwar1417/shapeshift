@@ -8,11 +8,11 @@
 
 Select a file, press ⌥Space and pick a format. Free, private and works offline.
 
-If you like it, leave me a ⭐ at the top of this page. It'll make my day :)<br>Made by [@the_ecomjet](https://www.instagram.com/the_ecomjet/)
+If it earns a spot in your menu bar, give it a ⭐ 👻<br>Made by [@the_ecomjet](https://www.instagram.com/the_ecomjet/)
 
 [See the page](https://kunwar1417.github.io/shapeshift/) · [Install](#install) · [Formats](#what-it-converts)
 
-<img src="docs/images/wheel-image.png" width="520" alt="The Shapeshift wheel open on a JPG, with PNG highlighted and four size choices around it">
+<img src="docs/images/hero.jpg" width="760" alt="The Shapeshift wheel open over a desktop, with PNG highlighted and four sizes to choose from">
 
 </div>
 

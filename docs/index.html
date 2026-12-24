@@ -4,142 +4,149 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Shapeshift for Mac</title>
-<meta name="description" content="Select a file, press Option + Space and pick a format. Shapeshift is a free, private file converter for Mac. Works offline.">
+<meta name="description" content="Convert images, PDFs and documents right from Finder. Select a file, press Option + Space and pick a format. Free, private and offline.">
 <meta property="og:title" content="Shapeshift: convert files in the blink of an eye">
-<meta property="og:description" content="Select a file, press Option + Space and pick a format. Shapeshift is a free, private file converter for Mac. Works offline.">
-<meta property="og:image" content="https://kunwar1417.github.io/shapeshift/images/wheel-image.png">
+<meta property="og:description" content="Convert images, PDFs and documents right from Finder. Free, private and offline.">
+<meta property="og:image" content="https://kunwar1417.github.io/shapeshift/images/hero.jpg">
 <meta property="og:url" content="https://kunwar1417.github.io/shapeshift/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/icon.png">
 <style>
-:root{color-scheme:light dark;--violet:#4b2be8;--sun:#ffa64d;--bg:light-dark(#fff,#15102b);--ink:light-dark(#1b1238,#f3f0ff);--soft:light-dark(#5b5376,#b9b0dc);--line:light-dark(#dcd6f3,#383058)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--card:light-dark(#f5f5f7,#161618);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#d2d2d7,#38383c);--link:light-dark(#4b2be8,#a594ff)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-img{max-width:100%;height:auto;display:block}
-.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}
-.in{max-width:1120px;margin:auto}
-h1,h2,h3,p{margin:0}
-h1{font-size:clamp(38px,5.4vw,60px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(30px,4vw,42px);line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
-h3{font-size:20px;line-height:1.3}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.violet{background:var(--violet);color:#fff}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:600}
-nav span{display:flex;align-items:center;gap:8px;font-size:19px}
-.links{display:flex;align-items:center;gap:20px}.ig{padding:10px 0}.hero .ask{text-wrap:balance;font-size:19px;font-weight:600;color:#fff;margin:22px 0 0}.ask a{color:#ffc27d;text-underline-offset:3px}.lead{font-size:20px;max-width:36em;margin-top:16px;color:#e6e0ff}.violet .steps p{color:#d9d1ff}.send{display:none;margin-top:14px;min-height:44px;padding:0;border:0;background:none;color:#fff;font:inherit;font-weight:600;text-decoration:underline;text-align:left;cursor:pointer}
-.hero{padding-top:20px;padding-bottom:32px}
-.hero .in>div:last-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:24px}
-.hero p{font-size:20px;margin:20px 0 28px;max-width:30em;color:#e6e0ff}
-.hero small{display:block;margin-top:18px;font-size:15px;color:#d5ccff}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:25px;font-weight:650;text-decoration:none;background:#fff;color:#2c1799}
-.btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff80}
-.btn:hover{filter:brightness(.94)}.btn.line:hover{background:#ffffff1f}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:36px;padding:0;list-style:none}
-.steps p,.soft{color:var(--soft)}
-kbd{font:inherit;font-weight:650;border:1px solid var(--line);border-bottom-width:3px;border-radius:7px;padding:1px 8px;white-space:nowrap}
-.key{display:block;font-size:30px;font-weight:700;margin-bottom:12px;height:48px}
-.key kbd{border-radius:11px;padding:3px 14px}
-.key svg{height:46px;display:block}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.two img{border-radius:28px}
-dl{margin:28px 0 0}dt{font-weight:700}dd{margin:0 0 14px;padding-bottom:14px;border-bottom:1px solid var(--line);color:var(--soft)}dd:last-child{border:0}
-.install{background:light-dark(#f1edff,#1e1740)}
-.install ol{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:28px}
-.install li>p{margin:4px 0 12px;color:var(--soft);max-width:44em}
-.code{position:relative;background:#1b1238;color:#f3f0ff;border-radius:16px}
-pre{margin:0;padding:20px 96px 20px 20px;overflow-x:auto;font:15px/1.7 ui-monospace,Menlo,monospace}
-.code button{position:absolute;top:10px;right:10px;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:#3a2d6e;color:#fff;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
-.star{background:linear-gradient(120deg,#ffa64d,#ff7a86);color:#2b0f2e}
-.star .in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
-.star svg{width:clamp(110px,18vw,200px)}
-.star p{margin:16px 0 24px;max-width:36em;font-size:19px}
-
-footer{padding-block:28px!important;font-size:15px;color:var(--soft)}
-footer .in{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px}
-footer a{padding:8px 0}
-@media(max-width:760px){.hero section{margin-top:28px}.send{display:block}.hero .in>div:last-child,.two,.steps{grid-template-columns:minmax(0,1fr)}.hero .in>div>img{margin:0 -12px;max-width:calc(100% + 24px)}.star .in{grid-template-columns:minmax(0,1fr)}.steps{gap:28px}pre{padding:64px 18px 18px;font-size:14px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+.in{max-width:1080px;margin:auto;padding-inline:max(22px,env(safe-area-inset-left))}
+section{padding-block:clamp(72px,10vw,136px)}
+h1{font-size:clamp(44px,7.4vw,84px);line-height:1.04;letter-spacing:-.035em;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,56px);line-height:1.07;letter-spacing:-.028em;font-weight:700;text-wrap:balance}
+h3{font-size:21px;line-height:1.25;letter-spacing:-.012em;font-weight:600}
+.sub{font-size:clamp(19px,2.2vw,23px);line-height:1.4;color:var(--soft);letter-spacing:-.01em;text-wrap:balance}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #7c5cff;outline-offset:3px;border-radius:6px}
+.mid{text-align:center}.mid .sub{max-width:34em;margin:18px auto 0}
+nav{display:flex;align-items:center;gap:26px;height:56px;font-size:15px}
+nav b{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:600;margin-right:auto}
+nav a{color:var(--ink);padding:12px 0}
+.hero{padding-block:clamp(40px,4.4vw,60px) 0}
+.act{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 28px;margin-top:32px;font-size:18px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 28px;border-radius:25px;background:#4b2be8;color:#fff;font-weight:500}
+.btn:hover{background:#5a3bf2;text-decoration:none}
+.act .more{padding:11px 0}
+.fine{font-size:14px;color:var(--soft);margin-top:20px}
+.send{display:none;margin:10px auto 0;min-height:44px;border:0;background:none;color:var(--link);font:inherit;cursor:pointer}
+.stage{max-width:1240px;margin:clamp(32px,3.4vw,44px) auto 0;padding-inline:22px}
+.stage img{width:100%;aspect-ratio:13/8;object-fit:cover;border-radius:clamp(22px,2.6vw,32px)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:clamp(40px,5vw,64px)}
+.card{background:var(--card);border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
+.card p{text-wrap:balance}
+.pic{height:230px;display:grid;place-items:center}
+.card div+div{padding:24px 28px 30px}
+.card p,.facts p{color:var(--soft);margin-top:6px}
+.file{text-align:center;font-size:14px;font-weight:500}
+.file img{width:132px;height:88px;object-fit:cover;border-radius:6px;outline:8px solid light-dark(#dcdce1,#3a3a3e);margin:8px auto 14px}
+.file span{background:#4b2be8;color:#fff;border-radius:5px;padding:2px 8px}
+.keys{display:flex;gap:10px}
+.keys kbd{height:72px;display:flex;align-items:flex-end;padding:0 14px 10px;border-radius:14px;background:light-dark(#fff,#2a2a2d);box-shadow:0 1px 0 light-dark(#c9c9ce,#000),0 6px 18px light-dark(#0000001a,#0008);font:inherit;font-size:16px;line-height:1.2;font-weight:500}
+.keys kbd:first-child{width:76px;align-items:center;justify-content:center;padding:0;font-size:30px}.keys kbd:last-child{width:158px;justify-content:center}
+.crop{width:100%;background:url(images/hero.jpg) 50% 21%/310% auto}
+.fit{padding-top:0}
+.two{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.two img{border-radius:28px;width:100%}
+.two .sub{margin-top:16px}
+dl{margin-top:28px}dt{font-weight:600;padding-top:16px;border-top:1px solid var(--line)}dd{color:var(--soft);padding:2px 0 16px}
+.night{background:#000;color:#f5f5f7}.night .sub,.night .facts p{color:#a1a1a6}
+@media(prefers-color-scheme:dark){.night{background:#0d0d10}}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:clamp(44px,6vw,72px)}
+.setup{background:var(--card)}
+.steps{max-width:760px;margin:clamp(40px,5vw,60px) auto 0;display:grid;gap:40px}
+.steps p{color:var(--soft);margin:6px 0 16px}
+.steps kbd{font:inherit;color:var(--ink);font-weight:500;white-space:nowrap}
+.code{position:relative;background:#1d1d1f;color:#f5f5f7;border-radius:18px}
+pre{margin:0;padding:22px 96px 22px 22px;overflow-x:auto;font:15px/1.7 ui-monospace,"SF Mono",Menlo,monospace}
+.code button{position:absolute;top:12px;right:12px;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#3a3a3e;color:#fff;font:inherit;font-size:15px;font-weight:500;cursor:pointer}
+.code button:hover{background:#4a4a4f}
+.end img{margin:0 auto 24px}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-block:18px}
+footer a{padding:12px 0;display:inline-block}
+@media(max-width:760px){.three,.two,.facts{grid-template-columns:minmax(0,1fr)}.facts{gap:28px}.send{display:block}.stage{padding-inline:12px}.stage img{aspect-ratio:4/5}nav{gap:20px}pre{padding:68px 20px 20px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="band violet hero"><div class="in">
-  <nav><span><img src="images/icon.png" width="40" height="40" alt="">Shapeshift</span><div class="links"><a class="ig" href="https://www.instagram.com/the_ecomjet/">Instagram</a><a class="ig" href="https://github.com/Kunwar1417/shapeshift">GitHub</a></div></nav>
-  <div>
-    <section>
-      <h1>Convert files in the blink of an&nbsp;eye</h1>
-      <p>Images, PDFs, documents. Select a file, press Option + Space, pick a format. Done! You never even leave Finder.</p>
-      <div class="btns"><a class="btn" href="#install">Get it free</a><a class="btn line" href="https://github.com/Kunwar1417/shapeshift">View on GitHub</a></div>
-      <p class="ask">Psst, if you like it, <a href="https://github.com/Kunwar1417/shapeshift">leave me a star on GitHub</a>. It&rsquo;ll make my day :)</p>
-      <button class="send" id="send" type="button">On your phone? Send this page to your Mac</button>
-      <small>For Macs on macOS 26 or later. Tested on Apple silicon.<br>Made by <a href="https://www.instagram.com/the_ecomjet/">@the_ecomjet</a></small>
-    </section>
-    <img src="images/wheel-image.png" width="1200" height="1200" alt="The Shapeshift wheel open on a photo, with PNG highlighted and sizes from Small to Large around it">
-  </div>
-</div></header>
+<header>
+  <nav class="in"><b><img src="images/icon.png" width="32" height="32" alt="">Shapeshift</b><a href="https://www.instagram.com/the_ecomjet/">Instagram</a><a href="https://github.com/Kunwar1417/shapeshift">GitHub</a></nav>
+</header>
 
 <main>
-<section class="band"><div class="in">
-  <h2>Select. Press. Pick.</h2>
-  <ol class="steps">
-    <li><span class="key"><svg viewBox="0 0 40 46" aria-hidden="true"><path d="M6 1h19l13 13v26a5 5 0 0 1-5 5H6a5 5 0 0 1-5-5V6a5 5 0 0 1 5-5z" fill="#7c5cff"/><path d="M25 1l13 13H29a4 4 0 0 1-4-4z" fill="#ffa64d"/></svg></span><h3>Select your files</h3><p>Click one file in Finder, or select a whole batch.</p></li>
-    <li><span class="key"><kbd>⌥</kbd> <kbd>Space</kbd></span><h3>Press Option + Space</h3><p>A wheel of formats opens right at your cursor.</p></li>
-    <li><span class="key"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="17" fill="none" stroke="#7c5cff" stroke-width="11" stroke-dasharray="15.8 2" transform="rotate(-116 23 23)"/><path d="M14.9 8.1a17 17 0 0 1 16.2 0" fill="none" stroke="#ffa64d" stroke-width="11"/></svg></span><h3>Pick a format</h3><p>Click it and you're done. Want a smaller file? Choose a size on the outer ring.</p></li>
+<section class="hero">
+  <div class="in mid">
+    <h1>Convert files in the blink of an&nbsp;eye.</h1>
+    <p class="sub">Images, PDFs and documents, right from Finder. Select a file, press Option&nbsp;+&nbsp;Space and pick a format.</p>
+    <div class="act"><a class="btn" href="#install">Get it free</a><a class="more" href="https://github.com/Kunwar1417/shapeshift">View on GitHub ›</a></div>
+    <button class="send" id="send" type="button">On your phone? Send this page to your Mac</button>
+    <p class="fine">For macOS 26 or later. Tested on Apple silicon.</p>
+  </div>
+  <div class="stage"><img src="images/hero.jpg" width="2080" height="1280" alt="The Shapeshift wheel open over a desktop, with PNG highlighted and four sizes to choose from"></div>
+</section>
+
+<section><div class="in">
+  <div class="mid"><h2>Select. Press. Pick.</h2></div>
+  <ol class="three">
+    <li class="card"><div class="pic"><div class="file"><img src="images/file.jpg" alt=""><span>Wallpaper.jpg</span></div></div><div><h3>Select your files</h3><p>One file in Finder, or a whole batch.</p></div></li>
+    <li class="card"><div class="pic"><div class="keys"><kbd>⌥</kbd><kbd>Space</kbd></div></div><div><h3>Press Option + Space</h3><p>A wheel of formats opens at your cursor.</p></div></li>
+    <li class="card"><div class="pic crop" role="img" aria-label="Close-up of the wheel with PNG selected"></div><div><h3>Pick a format</h3><p>The new file appears next to the original.</p></div></li>
   </ol>
 </div></section>
 
-<section class="band" style="padding-top:0"><div class="in two">
-  <img src="images/wheel-document.png" width="1200" height="1200" loading="lazy" alt="The wheel open on a Markdown file, offering PDF, HTML, Word and RTF">
+<section class="fit"><div class="in two">
+  <img src="images/documents.jpg" width="1200" height="1200" loading="lazy" alt="The wheel open on a Markdown file, offering PDF, HTML, Word and RTF">
   <div>
-    <h2>Only the formats that fit your file</h2>
-    <p class="soft" style="margin-top:14px">Shapeshift looks at what you selected and shows only what it can become.</p>
+    <h2>Only the formats that&nbsp;fit.</h2>
+    <p class="sub">Shapeshift looks at your file and shows what it can become. Nothing else.</p>
     <dl>
-      <dt>Images</dt><dd>To JPG, PNG, HEIC, AVIF, TIFF, GIF, BMP or PDF. Opens WebP too.</dd>
-      <dt>Several images</dt><dd>Convert them all at once, or combine them into one PDF.</dd>
-      <dt>PDFs</dt><dd>To PNG or JPG pages, plain text, RTF or a smaller PDF.</dd>
-      <dt>Documents and Markdown</dt><dd>To PDF, Word, RTF or HTML.</dd>
+      <dt>Images</dt><dd>JPG, PNG, HEIC, AVIF, TIFF, GIF, BMP or PDF. Opens WebP too.</dd>
+      <dt>Several images</dt><dd>Convert them together, or combine them into one PDF.</dd>
+      <dt>PDFs</dt><dd>PNG or JPG pages, plain text, RTF or a smaller PDF.</dd>
+      <dt>Documents and Markdown</dt><dd>PDF, Word, RTF or HTML.</dd>
     </dl>
   </div>
 </div></section>
 
-<section class="band violet"><div class="in">
-  <h2>Your files never leave your Mac</h2>
-  <p class="lead">Most online converters ask you to upload your files first. Shapeshift does all the work on your Mac, even with Wi&#8209;Fi off.</p>
-  <ul class="steps">
-    <li><h3>Private</h3><p>No uploads, no account and no tracking.</p></li>
-    <li><h3>Safe</h3><p>Your original is never changed. You can undo a conversion from the menu bar.</p></li>
-    <li><h3>Open</h3><p>All the code is public, so anyone can check how it works.</p></li>
+<section class="night"><div class="in">
+  <div class="mid"><h2>Your files never leave your&nbsp;Mac.</h2><p class="sub">No uploads. No account. No tracking. It even works with Wi&#8209;Fi off.</p></div>
+  <ul class="facts">
+    <li><h3>Your originals stay put</h3><p>Every conversion makes a new file. The one you started with is never changed.</p></li>
+    <li><h3>Undo is built in</h3><p>Picked the wrong format? Undo it from the menu bar.</p></li>
+    <li><h3>Nothing to hide</h3><p>All the code is public, so anyone can check how it works.</p></li>
   </ul>
 </div></section>
 
-<section class="band install" id="install"><div class="in">
-  <h2>Install it in three steps</h2>
-  <p class="soft" style="margin-top:14px;max-width:44em">You'll use Terminal, an app that's already on your Mac. Press ⌘ Space, type Terminal and press Return. Then copy and paste the steps below. No coding needed.</p>
-  <ol>
-    <li><h3>1. Get Apple's free tools</h3><p>Your Mac needs these to build the app. Paste this, press Return and click Install. It's a large download, so wait for it to finish. If it says the tools are already installed, go to step 2.</p>
+<section class="setup" id="install"><div class="in">
+  <div class="mid"><h2>Set it up in three steps.</h2><p class="sub">You'll use Terminal, an app already on your Mac. Press ⌘&nbsp;Space, type Terminal and press Return. No coding needed.</p></div>
+  <ol class="steps">
+    <li><h3>1. Get Apple's free tools</h3><p>Your Mac needs these to build the app. Paste this, press Return and click Install. It's a large download, so wait for it to finish. Already installed? Go to step 2.</p>
       <div class="code"><pre><code>xcode-select --install</code></pre><button type="button">Copy</button></div></li>
-    <li><h3>2. Install Shapeshift</h3><p>Paste all three lines and press Return. Shapeshift is added to your Applications folder and opens by itself. This can take a few minutes.</p>
+    <li><h3>2. Install Shapeshift</h3><p>Paste all three lines and press Return. After a few minutes, Shapeshift is in your Applications folder and opens by itself.</p>
       <div class="code"><pre><code>git clone https://github.com/Kunwar1417/shapeshift.git
 cd shapeshift
 scripts/install.sh</code></pre><button type="button">Copy</button></div></li>
-    <li><h3>3. Convert your first file</h3><p>Look for the little ghost in your menu bar. Select a file in Finder and press <kbd>⌥ Space</kbd>. When your Mac asks about controlling Finder, click Allow so Shapeshift can see which files you selected.</p></li>
+    <li><h3>3. Convert your first file</h3><p>Look for the ghost in your menu bar. Select a file in Finder and press <kbd>Option + Space</kbd>. When your Mac asks about controlling Finder, click Allow so Shapeshift can see which files you selected.</p>
+      <p>Need a hand? Read the <a href="https://github.com/Kunwar1417/shapeshift#if-something-goes-wrong">troubleshooting steps</a> or <a href="https://www.instagram.com/the_ecomjet/">message me on Instagram</a>.</p></li>
   </ol>
-  <p class="soft" style="margin-top:28px">Stuck? The <a href="https://github.com/Kunwar1417/shapeshift#if-something-goes-wrong">troubleshooting steps</a> cover the usual problems, or <a href="https://www.instagram.com/the_ecomjet/">message me on Instagram</a>.</p>
 </div></section>
 
-<section class="band star"><div class="in">
-  <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 7l12.8 27.4 30 3.8-22 20.7 5.7 29.7L50 74 23.500 88.600l5.700-29.700-22-20.700 30-3.800z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><rect x="39" y="43" width="7" height="13" rx="3.500" fill="#4b2be8"/><rect x="54" y="43" width="7" height="13" rx="3.500" fill="#4b2be8"/></svg>
-  <div>
-    <h2>Can I ask you a tiny favor? :)</h2>
-    <p>I made Shapeshift and I'm giving it away for free. If it saves you even one annoying file conversion, <a href="https://github.com/Kunwar1417/shapeshift"><b>leave me a star on GitHub</b></a>. It takes a second, it helps more people find it, and I'll be smiling all day.</p>
-    <p>Thank you! 💜<br><a href="https://www.instagram.com/the_ecomjet/">@the_ecomjet</a></p>
-  </div>
+<section class="end"><div class="in mid">
+  <img src="images/icon.png" width="112" height="112" alt="">
+  <h2>Free. Like all good ghosts.</h2>
+  <p class="sub">If Shapeshift earns a spot in your menu bar, <a href="https://github.com/Kunwar1417/shapeshift">give it a star on GitHub</a>&nbsp;👻</p>
 </div></section>
 </main>
 
-<footer class="band"><div class="in"><span>Made by <a href="https://www.instagram.com/the_ecomjet/">@the_ecomjet</a>. Free and open source.</span><a href="https://github.com/Kunwar1417/shapeshift">Source code</a><a href="https://github.com/Kunwar1417/shapeshift/issues">Report a problem</a></div></footer>
+<footer><div class="in"><span>Made by <a href="https://www.instagram.com/the_ecomjet/">@the_ecomjet</a></span><a href="https://github.com/Kunwar1417/shapeshift">Source code</a><a href="https://github.com/Kunwar1417/shapeshift/issues">Report a problem</a></div></footer>
 <script>
 document.querySelectorAll('.code button').forEach(b=>b.onclick=async()=>{
   const code=b.previousElementSibling;
