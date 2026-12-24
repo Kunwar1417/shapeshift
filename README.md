@@ -12,7 +12,7 @@ If it earns a spot in your menu bar, give it a ⭐ 👻<br>Made by [@the_ecomjet
 
 [See the page](https://kunwar1417.github.io/shapeshift/) · [Install](#install) · [Formats](#what-it-converts)
 
-<img src="docs/images/hero.jpg" width="620" alt="The Shapeshift wheel open over a desktop, with PNG highlighted and four sizes to choose from">
+<img src="docs/images/macbook.png" width="760" alt="A MacBook with the Shapeshift wheel open on its desktop, with PNG highlighted and four sizes to choose from">
 
 </div>
 
