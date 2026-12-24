@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Shapeshift for Mac</title>
-<meta name="description" content="Select a file in Finder, press Option-Space and pick a format. A free, offline, open-source file converter for Mac.">
-<meta property="og:title" content="Shapeshift for Mac">
-<meta property="og:description" content="Select a file, press ⌥Space, pick a format. Free, offline and open source.">
+<meta name="description" content="Select a file, press Option + Space and pick a format. Shapeshift is a free, private file converter for Mac. Works offline.">
+<meta property="og:title" content="Shapeshift: convert files without leaving Finder">
+<meta property="og:description" content="Select a file, press Option + Space and pick a format. Shapeshift is a free, private file converter for Mac. Works offline.">
 <meta property="og:image" content="https://kunwar1417.github.io/shapeshift/images/wheel-image.png">
 <meta property="og:url" content="https://kunwar1417.github.io/shapeshift/">
 <meta name="twitter:card" content="summary_large_image">
@@ -28,9 +28,9 @@ a{color:inherit}
 .violet{background:var(--violet);color:#fff}
 nav{display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:600}
 nav span{display:flex;align-items:center;gap:8px;font-size:19px}
-nav a{padding:10px 0}
+.links{display:flex;align-items:center;gap:20px}.ig{padding:10px 0}.st{width:19px;height:19px;margin-right:8px;color:#f08a1c;flex:none}.btn.line .st,.star .btn .st{color:var(--sun);width:19px}.btn.sm{min-height:44px;padding:0 18px;font-size:16px;white-space:nowrap}.lead{font-size:20px;max-width:36em;margin-top:16px;color:#e6e0ff}.violet .steps p{color:#d9d1ff}.send{display:none;margin-top:14px;min-height:44px;padding:0;border:0;background:none;color:#fff;font:inherit;font-weight:600;text-decoration:underline;text-align:left;cursor:pointer}.star .btn.ghost{background:none;color:#2b0f2e;box-shadow:inset 0 0 0 2px #2b0f2e}
 .hero{padding-top:20px;padding-bottom:32px}
-.hero .in>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:24px}
+.hero .in>div:last-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:24px}
 .hero p{font-size:20px;margin:20px 0 28px;max-width:30em;color:#e6e0ff}
 .hero small{display:block;margin-top:18px;font-size:15px;color:#d5ccff}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -60,19 +60,21 @@ pre{margin:0;padding:20px 96px 20px 20px;overflow-x:auto;font:15px/1.7 ui-monosp
 footer{padding-block:28px!important;font-size:15px;color:var(--soft)}
 footer .in{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px}
 footer a{padding:8px 0}
-@media(max-width:760px){.hero section{margin-top:28px}.hero .in>div,.two,.steps{grid-template-columns:minmax(0,1fr)}.hero div>div>img{margin:0 -12px;max-width:calc(100% + 24px)}.star .in{grid-template-columns:minmax(0,1fr)}.steps{gap:28px}pre{padding:64px 18px 18px;font-size:14px}}
+@media(max-width:760px){.hero section{margin-top:28px}.send{display:block}.hero .in>div:last-child,.two,.steps{grid-template-columns:minmax(0,1fr)}.hero .in>div>img{margin:0 -12px;max-width:calc(100% + 24px)}.star .in{grid-template-columns:minmax(0,1fr)}.steps{gap:28px}pre{padding:64px 18px 18px;font-size:14px}}
+@media(max-width:480px){.ig{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="band violet hero"><div class="in">
-  <nav><span><img src="images/icon.png" width="40" height="40" alt="">Shapeshift</span><a href="https://github.com/Kunwar1417/shapeshift">GitHub</a></nav>
+  <nav><span><img src="images/icon.png" width="40" height="40" alt="">Shapeshift</span><div class="links"><a class="ig" href="https://www.instagram.com/the_ecomjet/">Instagram</a><a class="btn sm" href="https://github.com/Kunwar1417/shapeshift"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.600 7.200.900-5.300 5 1.400 7.100L12 18.100l-6.300 3.500 1.400-7.100-5.300-5 7.200-.900z" fill="currentColor"/></svg>Star on GitHub</a></div></nav>
   <div>
     <section>
-      <h1>Convert images, PDFs and documents from Finder</h1>
-      <p>Select a file, press ⌥Space and pick a format from the wheel. The new file appears right beside the original.</p>
-      <div class="btns"><a class="btn" href="#install">Install it free</a><a class="btn line" href="https://github.com/Kunwar1417/shapeshift">View on GitHub</a></div>
-      <small>Works offline. Open source. Needs macOS 26 or later; tested on Apple Silicon.</small>
+      <h1>Convert&nbsp;files without leaving Finder</h1>
+      <p>Select a file, press Option + Space and pick a format. Your new file appears right next to the original.</p>
+      <div class="btns"><a class="btn" href="#install">Get it free</a><a class="btn line" href="https://github.com/Kunwar1417/shapeshift"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.600 7.200.900-5.300 5 1.400 7.100L12 18.100l-6.300 3.500 1.400-7.100-5.300-5 7.200-.900z" fill="currentColor"/></svg>Star on GitHub</a></div>
+      <button class="send" id="send" type="button">On your phone? Send this page to your Mac</button>
+      <small>For Macs on macOS 26 or later. Tested on Apple silicon.<br>Made by <a href="https://www.instagram.com/the_ecomjet/">@the_ecomjet</a></small>
     </section>
     <img src="images/wheel-image.png" width="1200" height="1200" alt="The Shapeshift wheel open on a photo, with PNG highlighted and sizes from Small to Large around it">
   </div>
@@ -80,61 +82,78 @@ footer a{padding:8px 0}
 
 <main>
 <section class="band"><div class="in">
-  <h2>Three moves and you're done</h2>
+  <h2>Select. Press. Pick.</h2>
   <ol class="steps">
-    <li><span class="key"><svg viewBox="0 0 40 46" aria-hidden="true"><path d="M6 1h19l13 13v26a5 5 0 0 1-5 5H6a5 5 0 0 1-5-5V6a5 5 0 0 1 5-5z" fill="#7c5cff"/><path d="M25 1l13 13H29a4 4 0 0 1-4-4z" fill="#ffa64d"/></svg></span><h3>Select files in Finder</h3><p>One file or a whole batch.</p></li>
-    <li><span class="key"><kbd>⌥</kbd> <kbd>Space</kbd></span><h3>Press Option + Space</h3><p>The wheel opens at your cursor. You can change the shortcut in Settings.</p></li>
-    <li><span class="key"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="17" fill="none" stroke="#7c5cff" stroke-width="11" stroke-dasharray="15.8 2" transform="rotate(-116 23 23)"/><path d="M14.9 8.1a17 17 0 0 1 16.2 0" fill="none" stroke="#ffa64d" stroke-width="11"/></svg></span><h3>Pick a format</h3><p>Move further out to choose a size or quality. Changed your mind? Undo it from the menu bar.</p></li>
+    <li><span class="key"><svg viewBox="0 0 40 46" aria-hidden="true"><path d="M6 1h19l13 13v26a5 5 0 0 1-5 5H6a5 5 0 0 1-5-5V6a5 5 0 0 1 5-5z" fill="#7c5cff"/><path d="M25 1l13 13H29a4 4 0 0 1-4-4z" fill="#ffa64d"/></svg></span><h3>Select your files</h3><p>Click one file in Finder, or select a whole batch.</p></li>
+    <li><span class="key"><kbd>⌥</kbd> <kbd>Space</kbd></span><h3>Press Option + Space</h3><p>A wheel of formats opens right at your cursor.</p></li>
+    <li><span class="key"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="17" fill="none" stroke="#7c5cff" stroke-width="11" stroke-dasharray="15.8 2" transform="rotate(-116 23 23)"/><path d="M14.9 8.1a17 17 0 0 1 16.2 0" fill="none" stroke="#ffa64d" stroke-width="11"/></svg></span><h3>Pick a format</h3><p>Click it and you're done. Want a smaller file? Choose a size on the outer ring.</p></li>
   </ol>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="in two">
   <img src="images/wheel-document.png" width="1200" height="1200" loading="lazy" alt="The wheel open on a Markdown file, offering PDF, HTML, Word and RTF">
   <div>
-    <h2>It only shows what your file can become</h2>
+    <h2>Only the formats that fit your file</h2>
+    <p class="soft" style="margin-top:14px">Shapeshift looks at what you selected and shows only what it can become.</p>
     <dl>
-      <dt>Images</dt><dd>JPG, PNG, HEIC, AVIF, TIFF, GIF, BMP and PDF. Opens WebP too.</dd>
-      <dt>Several images</dt><dd>Convert them together, or combine them into one PDF.</dd>
-      <dt>PDFs</dt><dd>PNG or JPG pages, text, RTF, or a smaller PDF.</dd>
-      <dt>Documents and Markdown</dt><dd>PDF, Word, RTF and HTML.</dd>
-      <dt>Your originals</dt><dd>Never changed or uploaded. The app makes no network calls.</dd>
+      <dt>Images</dt><dd>To JPG, PNG, HEIC, AVIF, TIFF, GIF, BMP or PDF. Opens WebP too.</dd>
+      <dt>Several images</dt><dd>Convert them all at once, or combine them into one PDF.</dd>
+      <dt>PDFs</dt><dd>To PNG or JPG pages, plain text, RTF or a smaller PDF.</dd>
+      <dt>Documents and Markdown</dt><dd>To PDF, Word, RTF or HTML.</dd>
     </dl>
   </div>
 </div></section>
 
+<section class="band violet"><div class="in">
+  <h2>Your files never leave your Mac</h2>
+  <p class="lead">Most online converters ask you to upload your files first. Shapeshift does all the work on your Mac, even with Wi&#8209;Fi off.</p>
+  <ul class="steps">
+    <li><h3>Private</h3><p>No uploads, no account and no tracking.</p></li>
+    <li><h3>Safe</h3><p>Your original is never changed. You can undo a conversion from the menu bar.</p></li>
+    <li><h3>Open</h3><p>All the code is public, so anyone can check how it works.</p></li>
+  </ul>
+</div></section>
+
 <section class="band install" id="install"><div class="in">
-  <h2>Build it on your Mac</h2>
-  <p class="soft" style="margin-top:14px;max-width:44em">You build Shapeshift from its source code, so you can see exactly what you're running. Open the Terminal app and paste these in.</p>
+  <h2>Install it in three steps</h2>
+  <p class="soft" style="margin-top:14px;max-width:44em">You'll use Terminal, an app that's already on your Mac. Press ⌘ Space, type Terminal and press Return. Then copy and paste the steps below. No coding needed.</p>
   <ol>
-    <li><h3>Get Apple's free developer tools</h3><p>Skip this if you already have them. It's a large download, so give it time to finish.</p>
+    <li><h3>1. Get Apple's free tools</h3><p>Your Mac needs these to build the app. Paste this, press Return and click Install. It's a large download, so wait for it to finish. If it says the tools are already installed, go to step 2.</p>
       <div class="code"><pre><code>xcode-select --install</code></pre><button type="button">Copy</button></div></li>
-    <li><h3>Download, build and open Shapeshift</h3><p>The script checks your Mac, builds the app and puts it in Applications. The first build can take a few minutes.</p>
+    <li><h3>2. Install Shapeshift</h3><p>Paste all three lines and press Return. Shapeshift is added to your Applications folder and opens by itself. This can take a few minutes.</p>
       <div class="code"><pre><code>git clone https://github.com/Kunwar1417/shapeshift.git
 cd shapeshift
 scripts/install.sh</code></pre><button type="button">Copy</button></div></li>
-    <li><h3>Try it on a file</h3><p>Look for the ghost in your menu bar, select a file in Finder and press <kbd>⌥ Space</kbd>. When macOS asks about controlling Finder, click Allow. That's how Shapeshift sees your selection.</p></li>
+    <li><h3>3. Convert your first file</h3><p>Look for the little ghost in your menu bar. Select a file in Finder and press <kbd>⌥ Space</kbd>. When your Mac asks about controlling Finder, click Allow so Shapeshift can see which files you selected.</p></li>
   </ol>
-  <p class="soft" style="margin-top:28px">Stuck? The <a href="https://github.com/Kunwar1417/shapeshift#if-something-goes-wrong">troubleshooting steps</a> cover the usual problems.</p>
+  <p class="soft" style="margin-top:28px">Stuck? The <a href="https://github.com/Kunwar1417/shapeshift#if-something-goes-wrong">troubleshooting steps</a> cover the usual problems, or <a href="https://www.instagram.com/the_ecomjet/">message me on Instagram</a>.</p>
 </div></section>
 
 <section class="band star"><div class="in">
   <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 7l12.8 27.4 30 3.8-22 20.7 5.7 29.7L50 74 23.500 88.600l5.700-29.700-22-20.700 30-3.800z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><rect x="39" y="43" width="7" height="13" rx="3.500" fill="#4b2be8"/><rect x="54" y="43" width="7" height="13" rx="3.500" fill="#4b2be8"/></svg>
   <div>
-    <h2>Did it save you a trip to a converter site?</h2>
-    <p>Shapeshift is free, with no ads or sign-up. If you like it, give it a star. It takes one click, helps other Mac users find it, and tells me to keep building.</p>
-    <a class="btn" href="https://github.com/Kunwar1417/shapeshift">Star it on GitHub</a>
-    <p style="font-size:15px;margin:14px 0 0">The Star button is at the top right of the GitHub page.</p>
+    <h2>Like it? Give it a star.</h2>
+    <p>Shapeshift is free. A star on GitHub is the best way to say thanks, and it helps more Mac users find it. Open the page and click Star at the top right.</p>
+    <div class="btns"><a class="btn" href="https://github.com/Kunwar1417/shapeshift"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.600 7.200.900-5.300 5 1.400 7.100L12 18.100l-6.300 3.500 1.400-7.100-5.300-5 7.200-.900z" fill="currentColor"/></svg>Star on GitHub</a><a class="btn ghost" href="https://www.instagram.com/the_ecomjet/">Follow @the_ecomjet</a></div>
   </div>
 </div></section>
 </main>
 
-<footer class="band"><div class="in"><span>Shapeshift is open source under the MIT License.</span><a href="https://github.com/Kunwar1417/shapeshift">Source code</a><a href="https://github.com/Kunwar1417/shapeshift/issues">Report a problem</a></div></footer>
+<footer class="band"><div class="in"><span>Made by <a href="https://www.instagram.com/the_ecomjet/">@the_ecomjet</a>. Free and open source.</span><a href="https://github.com/Kunwar1417/shapeshift">Source code</a><a href="https://github.com/Kunwar1417/shapeshift/issues">Report a problem</a></div></footer>
 <script>
 document.querySelectorAll('.code button').forEach(b=>b.onclick=async()=>{
   const code=b.previousElementSibling;
   try{await navigator.clipboard.writeText(code.textContent.trim());b.textContent='Copied'}
   catch{getSelection().selectAllChildren(code);b.textContent='Press ⌘C'}
   setTimeout(()=>b.textContent='Copy',2000)});
+const send=document.getElementById('send');
+send.onclick=async()=>{
+  const url='https://kunwar1417.github.io/shapeshift/';
+  try{
+    if(navigator.share)await navigator.share({title:'Shapeshift for Mac',url});
+    else{await navigator.clipboard.writeText(url);send.textContent='Link copied. Open it on your Mac.'}
+  }catch(e){if(e.name!=='AbortError')send.textContent='Open this on your Mac: '+url}
+};
 </script>
 </body>
 </html>
