@@ -4,11 +4,11 @@
 
 # Shapeshift
 
-**Convert files without leaving Finder.**
+**Convert files in the blink of an eye.**
 
 Select a file, press ⌥Space and pick a format. Free, private and works offline.
 
-⭐ **Like it? [Star this repo](https://github.com/Kunwar1417/shapeshift)** · Made by [@the_ecomjet](https://www.instagram.com/the_ecomjet/)
+If you like it, leave me a ⭐ at the top of this page. It'll make my day :)<br>Made by [@the_ecomjet](https://www.instagram.com/the_ecomjet/)
 
 [See the page](https://kunwar1417.github.io/shapeshift/) · [Install](#install) · [Formats](#what-it-converts)
 
